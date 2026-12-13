@@ -1,0 +1,17 @@
+[
+    {
+        "name": "nawal",
+        "age": 21,
+        "cgpa": 3.61
+    },
+    {
+        "name": "saea",
+        "age": 17,
+        "cgpa": 3.5
+    },
+    {
+        "name": "ali",
+        "age": 18,
+        "cgpa": 2.9
+    }
+]
